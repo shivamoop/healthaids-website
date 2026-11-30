@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="refresh" content="5;url=https://www.grhindia.in">
+  <title>Health Aids is now GRH</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      overflow: hidden;
+      background-color: #f8fafc;
+      color: #334155;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+      max-width: 460px;
+      width: 100%;
+      padding: 2.75rem 2.25rem 2rem;
+      text-align: center;
+    }
+
+    .brand-logo {
+      display: block;
+      margin: 0 auto 1.5rem auto;
+      max-height: 48px;
+      max-width: 200px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .company-title {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #0f172a;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+
+    .message {
+      font-size: 0.95rem;
+      line-height: 1.55;
+      color: #475569;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-grh {
+      display: inline-block;
+      background-color: #1eb8c9;
+      color: #ffffff;
+      font-size: 0.975rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.85rem 2rem;
+      border-radius: 6px;
+      transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      box-shadow: 0 2px 8px rgba(30, 184, 201, 0.25);
+    }
+
+    .btn-grh:hover {
+      background-color: #179caa;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(30, 184, 201, 0.35);
+    }
+
+    .btn-grh:active {
+      transform: translateY(0);
+    }
+
+    .redirect-timer {
+      margin-top: 1.25rem;
+      font-size: 0.8125rem;
+      color: #94a3b8;
+    }
+
+    .redirect-timer strong {
+      color: #64748b;
+    }
+
+    .footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #f1f5f9;
+      font-size: 0.775rem;
+      color: #94a3b8;
+      letter-spacing: 0.01em;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 2.25rem 1.5rem 1.75rem;
+      }
+      .company-title {
+        font-size: 1.35rem;
+      }
+      .brand-logo {
+        max-height: 42px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="assets/logo.png" alt="Health Aids Logo" class="brand-logo" width="160" height="48">
+    <h1 class="company-title">Health Aids is now GRH</h1>
+    <p class="message">For products, partnerships and orders, please visit GRH.</p>
+    <a href="https://www.grhindia.in" class="btn-grh">Visit GRH &rarr;</a>
+    <p class="redirect-timer">Redirecting to GRH in <strong id="countdown">5</strong> seconds&hellip;</p>
+    <footer class="footer">&copy; 2026 GRH</footer>
+  </main>
+
+  <script>
+    (function() {
+      var remaining = 5;
+      var counterEl = document.getElementById('countdown');
+      var interval = setInterval(function() {
+        remaining--;
+        if (counterEl) {
+          counterEl.textContent = remaining;
+        }
+        if (remaining <= 0) {
+          clearInterval(interval);
+          window.location.href = "https://www.grhindia.in";
+        }
+      }, 1000);
+    })();
+  </script>
+</body>
+</html>
