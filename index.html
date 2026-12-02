@@ -3,149 +3,633 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="5;url=https://www.grhindia.in">
-  <title>Health Aids is now GRH</title>
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      height: 100%;
-      overflow: hidden;
-      background-color: #f8fafc;
-      color: #334155;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 1.25rem;
-    }
-
-    .card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
-      max-width: 460px;
-      width: 100%;
-      padding: 2.75rem 2.25rem 2rem;
-      text-align: center;
-    }
-
-    .brand-logo {
-      display: block;
-      margin: 0 auto 1.5rem auto;
-      max-height: 48px;
-      max-width: 200px;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-    }
-
-    .company-title {
-      font-size: 1.45rem;
-      font-weight: 700;
-      color: #0f172a;
-      letter-spacing: -0.02em;
-      margin-bottom: 1rem;
-    }
-
-    .message {
-      font-size: 0.95rem;
-      line-height: 1.55;
-      color: #475569;
-      margin-bottom: 1.75rem;
-    }
-
-    .btn-grh {
-      display: inline-block;
-      background-color: #1eb8c9;
-      color: #ffffff;
-      font-size: 0.975rem;
-      font-weight: 600;
-      text-decoration: none;
-      padding: 0.85rem 2rem;
-      border-radius: 6px;
-      transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
-      box-shadow: 0 2px 8px rgba(30, 184, 201, 0.25);
-    }
-
-    .btn-grh:hover {
-      background-color: #179caa;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(30, 184, 201, 0.35);
-    }
-
-    .btn-grh:active {
-      transform: translateY(0);
-    }
-
-    .redirect-timer {
-      margin-top: 1.25rem;
-      font-size: 0.8125rem;
-      color: #94a3b8;
-    }
-
-    .redirect-timer strong {
-      color: #64748b;
-    }
-
-    .footer {
-      margin-top: 2rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid #f1f5f9;
-      font-size: 0.775rem;
-      color: #94a3b8;
-      letter-spacing: 0.01em;
-    }
-
-    @media (max-width: 480px) {
-      .card {
-        padding: 2.25rem 1.5rem 1.75rem;
-      }
-      .company-title {
-        font-size: 1.35rem;
-      }
-      .brand-logo {
-        max-height: 42px;
-      }
-    }
-  </style>
+  <meta name="robots" content="index, follow">
+  <title>Health Aids | Trusted Healthcare Distribution Partner Across India</title>
+  <meta name="description" content="Health Aids is a trusted national healthcare distribution partner distributing medical devices, pharmaceuticals, hospital equipment, components, and consumables across India.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="card">
-    <img src="assets/logo.png" alt="Health Aids Logo" class="brand-logo" width="160" height="48">
-    <h1 class="company-title">Health Aids is now GRH</h1>
-    <p class="message">For products, partnerships and orders, please visit GRH.</p>
-    <a href="https://www.grhindia.in" class="btn-grh">Visit GRH &rarr;</a>
-    <p class="redirect-timer">Redirecting to GRH in <strong id="countdown">5</strong> seconds&hellip;</p>
-    <footer class="footer">&copy; 2026 GRH</footer>
-  </main>
 
-  <script>
-    (function() {
-      var remaining = 5;
-      var counterEl = document.getElementById('countdown');
-      var interval = setInterval(function() {
-        remaining--;
-        if (counterEl) {
-          counterEl.textContent = remaining;
-        }
-        if (remaining <= 0) {
-          clearInterval(interval);
-          window.location.href = "https://www.grhindia.in";
-        }
-      }, 1000);
-    })();
-  </script>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#about" class="brand-link" aria-label="Health Aids Home">
+        <img src="assets/healthaids-logo.svg" alt="Health Aids Logo" class="brand-logo" width="194" height="36">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#distribute">What We Distribute</a></li>
+        <li><a href="#principals">Our Principals</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#customers">Customers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Partner With Us</a>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#distribute">What We Distribute</a>
+      <a href="#principals">Our Principals</a>
+      <a href="#services">Services</a>
+      <a href="#customers">Customers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- 1) Home / About -->
+  <section class="hero" id="about">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-tag">Pan-India Healthcare Distribution</span>
+        <h1 class="hero-title">Trusted healthcare distribution partner for decades</h1>
+        <p class="hero-lead">
+          Health Aids partners with leading global and domestic manufacturers to distribute medical devices,
+          pharmaceuticals, hospital equipment, components, and consumables across India—connecting critical clinical
+          technologies reliably to hospitals, laboratories, and healthcare institutions nationwide.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Send an Enquiry</a>
+          <a href="#principals" class="btn btn-outline">View Our Principals</a>
+        </div>
+      </div>
+
+      <!-- Key Numbers Row (Placeholders awaiting final figures) -->
+      <div class="metrics-row" aria-label="Key distribution metrics">
+        <div class="metric-item">
+          <div class="metric-value">XX+</div>
+          <div class="metric-label">Partner Brands</div>
+          <div class="metric-note">Figure pending confirmation</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">XXX+</div>
+          <div class="metric-label">Hospitals Served</div>
+          <div class="metric-note">Figure pending confirmation</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">XX</div>
+          <div class="metric-label">States Covered</div>
+          <div class="metric-note">Figure pending confirmation</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">XXX+</div>
+          <div class="metric-label">Channel Partners</div>
+          <div class="metric-note">Figure pending confirmation</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) What We Distribute -->
+  <section class="section" id="distribute">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Distribute</span>
+        <h2 class="section-title">Comprehensive Portfolio Across Five Core Verticals</h2>
+        <p class="section-desc">
+          End-to-end sourcing, cold-chain storage, and compliant institutional delivery across acute care,
+          diagnostics, and surgical departments.
+        </p>
+      </div>
+
+      <div class="categories-grid">
+        <!-- 1. Medical Devices -->
+        <article class="category-tile">
+          <div class="tile-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h3 class="tile-title">Medical Devices</h3>
+          <p class="tile-desc">
+            Diagnostic analyzers, renal therapy systems, and specialized point-of-care clinical devices.
+          </p>
+          <div class="tile-specialities">
+            <strong>Main Specialities Served</strong>
+            Transfusion Medicine &bull; Renal Care &bull; Critical Care &bull; Diagnostics
+          </div>
+        </article>
+
+        <!-- 2. Pharmaceuticals -->
+        <article class="category-tile">
+          <div class="tile-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/>
+              <path d="m8.5 8.5 7 7"/>
+            </svg>
+          </div>
+          <h3 class="tile-title">Pharmaceuticals</h3>
+          <p class="tile-desc">
+            Hospital-grade parenteral therapies, intravenous fluids, and clinical nutrition formulations.
+          </p>
+          <div class="tile-specialities">
+            <strong>Main Specialities Served</strong>
+            Intensive Care &bull; Clinical Nutrition &bull; Oncology &bull; Perioperative Care
+          </div>
+        </article>
+
+        <!-- 3. Hospital Equipment -->
+        <article class="category-tile">
+          <div class="tile-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2"/>
+              <path d="M8 20h8M12 16v4M7 10h2l1.5-3 2 6 1.5-3h3"/>
+            </svg>
+          </div>
+          <h3 class="tile-title">Hospital Equipment</h3>
+          <p class="tile-desc">
+            Capital clinical hardware, infusion pumps, dialysis cyclers, and automated lab workcells.
+          </p>
+          <div class="tile-specialities">
+            <strong>Main Specialities Served</strong>
+            Blood Banks &bull; Operating Theatres &bull; Dialysis Units &bull; Central Labs
+          </div>
+        </article>
+
+        <!-- 4. Consumables & Disposables -->
+        <article class="category-tile">
+          <div class="tile-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+              <path d="M9 12h6M12 9v6"/>
+            </svg>
+          </div>
+          <h3 class="tile-title">Consumables &amp; Disposables</h3>
+          <p class="tile-desc">
+            Sterile single-use surgical supplies, infusion sets, and hospital infection prevention products.
+          </p>
+          <div class="tile-specialities">
+            <strong>Main Specialities Served</strong>
+            Infection Prevention &bull; Surgery &amp; Sterile Care &bull; IV Therapy &bull; Nephrology
+          </div>
+        </article>
+
+        <!-- 5. Components -->
+        <article class="category-tile">
+          <div class="tile-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>
+            </svg>
+          </div>
+          <h3 class="tile-title">Components</h3>
+          <p class="tile-desc">
+            Precision medical-grade sub-assemblies, tubing sets, reagents, and diagnostic cassettes.
+          </p>
+          <div class="tile-specialities">
+            <strong>Main Specialities Served</strong>
+            Immunohematology Labs &bull; Hemostasis Testing &bull; MedTech OEM &bull; Assay Kits
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Our Principals -->
+  <section class="section section-subtle" id="principals">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Principals</span>
+        <h2 class="section-title">Global Healthcare Manufacturers We Represent</h2>
+        <p class="section-desc">
+          Click any partner logo below to view their company profile and the product lines we distribute in India.
+        </p>
+      </div>
+
+      <div class="principals-grid">
+        <button type="button" class="principal-card" data-principal="immucor">
+          <div class="principal-logo-wrap">
+            <img src="assets/principals/immucor.png" alt="Immucor" class="principal-logo" loading="lazy">
+          </div>
+          <div>
+            <div class="principal-name">Immucor</div>
+            <div class="principal-cta">View profile &rarr;</div>
+          </div>
+        </button>
+
+        <button type="button" class="principal-card" data-principal="fresenius-kabi">
+          <div class="principal-logo-wrap">
+            <img src="assets/principals/fresenius-kabi.svg" alt="Fresenius Kabi" class="principal-logo" loading="lazy">
+          </div>
+          <div>
+            <div class="principal-name">Fresenius Kabi</div>
+            <div class="principal-cta">View profile &rarr;</div>
+          </div>
+        </button>
+
+        <button type="button" class="principal-card" data-principal="vantive">
+          <div class="principal-logo-wrap">
+            <img src="assets/principals/vantive.svg" alt="Vantive" class="principal-logo" loading="lazy">
+          </div>
+          <div>
+            <div class="principal-name">Vantive</div>
+            <div class="principal-cta">View profile &rarr;</div>
+          </div>
+        </button>
+
+        <button type="button" class="principal-card" data-principal="werfen">
+          <div class="principal-logo-wrap">
+            <img src="assets/principals/werfen.png" alt="Werfen" class="principal-logo" loading="lazy">
+          </div>
+          <div>
+            <div class="principal-name">Werfen</div>
+            <div class="principal-cta">View profile &rarr;</div>
+          </div>
+        </button>
+
+        <button type="button" class="principal-card" data-principal="solventum">
+          <div class="principal-logo-wrap">
+            <img src="assets/principals/solventum.svg" alt="Solventum" class="principal-logo" loading="lazy">
+          </div>
+          <div>
+            <div class="principal-name">Solventum</div>
+            <div class="principal-cta">View profile &rarr;</div>
+          </div>
+        </button>
+      </div>
+
+      <p class="principals-footnote">
+        Additional partner principals can be added as the final portfolio list is confirmed.
+      </p>
+    </div>
+  </section>
+
+  <!-- 4) Services (Ready to update verbatim from the company PPT Services slide) -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Services</span>
+        <h2 class="section-title">End-to-End Distribution &amp; Market Access Capabilities</h2>
+        <p class="section-desc">
+          Structured commercial, regulatory, and logistics execution tailored for medical manufacturers and hospital buyers.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <path d="M14 2v6h6M9 15l2 2 4-4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Regulatory &amp; Import Compliance</h3>
+            <p class="service-desc">End-to-end customs clearance, CDSCO alignment, and import licensing support.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              <path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Cold-Chain &amp; Warehousing</h3>
+            <p class="service-desc">Temperature-controlled storage with batch traceability and shelf-life management.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="1"/>
+              <path d="M16 8h4l3 3v5h-7V8z"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Pan-India Logistics</h3>
+            <p class="service-desc">Timely dispatch to tertiary hospitals, clinics, and regional hubs across India.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 21h18M5 21V7l7-4 7 4v14"/>
+              <path d="M9 21v-6h6v6M12 7v4M10 9h4"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Institutional &amp; Tender Supply</h3>
+            <p class="service-desc">Rate contract management and supply fulfillment for public and private hospitals.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Channel &amp; Key Account Sales</h3>
+            <p class="service-desc">Dedicated field coverage across clinicians, procurement teams, and sub-distributors.</p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 16v-4M12 8h.01"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="service-title">Clinical &amp; Technical Support</h3>
+            <p class="service-desc">On-site product orientation, installation coordination, and application assistance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Customers -->
+  <section class="section section-subtle" id="customers">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Customers</span>
+        <h2 class="section-title">Hospitals &amp; Institutions We Supply</h2>
+        <p class="section-desc">
+          Trusted by leading multi-specialty corporate hospital groups, medical institutes, and public health centers across India.
+        </p>
+      </div>
+
+      <div class="customers-grid">
+        <div class="customer-logo-card" title="AIIMS">
+          <img src="assets/customers/aiims_transparent.png" alt="AIIMS Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="PGIMER Chandigarh">
+          <img src="assets/customers/pgimer_transparent.png" alt="PGIMER Chandigarh Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="ABVIMS &amp; Dr. RML Hospital">
+          <img src="assets/customers/abvims_rml_transparent.png" alt="ABVIMS &amp; Dr. RML Hospital Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="CMC Vellore">
+          <img src="assets/customers/cmc_vellore_transparent.png" alt="CMC Vellore Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Apollo Hospitals">
+          <img src="assets/customers/apollo.svg" alt="Apollo Hospitals Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Fortis Healthcare">
+          <img src="assets/customers/fortis.svg" alt="Fortis Healthcare Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Max Healthcare">
+          <img src="assets/customers/max_healthcare.svg" alt="Max Healthcare Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Medanta">
+          <img src="assets/customers/medanta.svg" alt="Medanta Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Narayana Health">
+          <img src="assets/customers/narayana_health.svg" alt="Narayana Health Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Manipal Hospitals">
+          <img src="assets/customers/manipal_transparent.png" alt="Manipal Hospitals Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Sir Ganga Ram Hospital">
+          <img src="assets/customers/sgrh_transparent.png" alt="Sir Ganga Ram Hospital Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Lilavati Hospital">
+          <img src="assets/customers/lilavati_transparent.png" alt="Lilavati Hospital Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Kokilaben Dhirubhai Ambani Hospital">
+          <img src="assets/customers/kokilaben_transparent.png" alt="Kokilaben Hospital Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Aster DM Healthcare">
+          <img src="assets/customers/aster.svg" alt="Aster Hospitals Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="KIMS Hospitals">
+          <img src="assets/customers/kims.svg" alt="KIMS Hospitals Logo" loading="lazy">
+        </div>
+        <div class="customer-logo-card" title="Paras Health">
+          <img src="assets/customers/paras_health.svg" alt="Paras Health Logo" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Contact & Two Enquiry Forms -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Contact</span>
+        <h2 class="section-title">Get in Touch With Health Aids</h2>
+        <p class="section-desc">
+          Reach our corporate office directly or submit an enquiry tailored for hospital procurement or manufacturer partnerships.
+        </p>
+      </div>
+
+      <!-- Direct Address, Phone, Email -->
+      <div class="contact-details-bar">
+        <div class="contact-detail-card">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Corporate Office</div>
+            <div class="contact-detail-val">406 Global Foyer, Golf Course Road, Sector 43, Gurugram 122002, India</div>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Phone</div>
+            <div class="contact-detail-val">
+              <a href="tel:+919615961587">+91-9615961587</a> &bull; <a href="tel:01244258167">0124-4258167</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-detail-card">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-val"><a href="mailto:info@healthaids.in">info@healthaids.in</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two Short Enquiry Forms -->
+      <div class="forms-grid">
+        <!-- Form 1: Hospitals & Buyers -->
+        <div class="form-card">
+          <div class="form-card-header">
+            <span class="form-badge">For Hospitals &amp; Buyers</span>
+            <h3>Product &amp; Procurement Enquiry</h3>
+            <p>Request product quotations, institutional rate contracts, or order support.</p>
+          </div>
+
+          <form id="buyer-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="buyer-org">Hospital / Institution Name</label>
+                <input type="text" id="buyer-org" name="Hospital / Institution" class="form-control" required placeholder="e.g., Apollo Hospital">
+              </div>
+              <div class="form-group">
+                <label for="buyer-name">Contact Name</label>
+                <input type="text" id="buyer-name" name="Contact Name" class="form-control" required placeholder="Dr. / Mr. / Ms.">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="buyer-email">Email Address</label>
+                <input type="email" id="buyer-email" name="Email" class="form-control" required placeholder="procurement@hospital.com">
+              </div>
+              <div class="form-group">
+                <label for="buyer-phone">Phone Number</label>
+                <input type="tel" id="buyer-phone" name="Phone" class="form-control" required placeholder="+91 98XXXXXXXX">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="buyer-category">Product Category</label>
+              <select id="buyer-category" name="Product Category" class="form-control" required>
+                <option value="">Select a category</option>
+                <option value="Medical Devices">Medical Devices</option>
+                <option value="Pharmaceuticals">Pharmaceuticals</option>
+                <option value="Hospital Equipment">Hospital Equipment</option>
+                <option value="Consumables &amp; Disposables">Consumables &amp; Disposables</option>
+                <option value="Components">Components</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="buyer-notes">Requirement Details</label>
+              <textarea id="buyer-notes" name="Requirement" class="form-control" required placeholder="Share product name, department, or city"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Buyer Enquiry</button>
+            <div class="form-status" id="buyer-status" role="status"></div>
+          </form>
+        </div>
+
+        <!-- Form 2: Manufacturers -->
+        <div class="form-card">
+          <div class="form-card-header">
+            <span class="form-badge">For Manufacturers</span>
+            <h3>India Distribution Partnership</h3>
+            <p>Looking for an established healthcare distribution partner in India? Share your portfolio.</p>
+          </div>
+
+          <form id="manufacturer-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="mfg-company">Company Name</label>
+                <input type="text" id="mfg-company" name="Company" class="form-control" required placeholder="Manufacturer name">
+              </div>
+              <div class="form-group">
+                <label for="mfg-country">Country / Headquarters</label>
+                <input type="text" id="mfg-country" name="Country" class="form-control" required placeholder="e.g., Germany, USA">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="mfg-name">Contact Name &amp; Role</label>
+                <input type="text" id="mfg-name" name="Contact" class="form-control" required placeholder="Name &amp; title">
+              </div>
+              <div class="form-group">
+                <label for="mfg-email">Work Email</label>
+                <input type="email" id="mfg-email" name="Email" class="form-control" required placeholder="partnerships@company.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mfg-segment">Portfolio Segment</label>
+              <select id="mfg-segment" name="Portfolio Segment" class="form-control" required>
+                <option value="">Select primary segment</option>
+                <option value="Medical Devices">Medical Devices</option>
+                <option value="Pharmaceuticals">Pharmaceuticals</option>
+                <option value="Hospital Equipment">Hospital Equipment</option>
+                <option value="Consumables &amp; Disposables">Consumables &amp; Disposables</option>
+                <option value="Components">Components</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mfg-notes">Product Line &amp; Regulatory Status</label>
+              <textarea id="mfg-notes" name="Details" class="form-control" required placeholder="Brief summary of products and CE / FDA / CDSCO status"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Partnership Enquiry</button>
+            <div class="form-status" id="manufacturer-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Health Aids. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#distribute">What We Distribute</a>
+        <a href="#principals">Our Principals</a>
+        <a href="#services">Services</a>
+        <a href="#customers">Customers</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Principal Profile Modal -->
+  <div class="modal-overlay" id="principal-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-logo-box">
+        <img id="modal-logo" src="" alt="">
+      </div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-subtitle" id="modal-subtitle"></p>
+
+      <div class="modal-block">
+        <h4>Who They Are</h4>
+        <p id="modal-about"></p>
+      </div>
+
+      <div class="modal-block">
+        <h4>What We Distribute</h4>
+        <p id="modal-distributes"></p>
+      </div>
+
+      <a id="modal-url" href="#" target="_blank" rel="noopener noreferrer" class="modal-link">
+        Visit Official Website &rarr;
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
