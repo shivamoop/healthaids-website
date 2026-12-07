@@ -4,10 +4,10 @@
    ========================================================================== */
 
 :root {
-  --brand: #0f4c81;
-  --brand-hover: #0a3860;
-  --brand-tint: #f1f6fb;
-  --brand-border: #d5e3f0;
+  --brand: #3f48cc;
+  --brand-hover: #323ab0;
+  --brand-tint: #f4f5fc;
+  --brand-border: #d8dbf5;
   --bg: #ffffff;
   --bg-subtle: #f8fafc;
   --text: #0f172a;
@@ -122,7 +122,7 @@ a {
 }
 
 .brand-logo {
-  height: 36px;
+  height: 44px;
   width: auto;
 }
 
@@ -757,7 +757,7 @@ a {
 .form-control:focus {
   outline: none;
   border-color: var(--brand);
-  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.12);
+  box-shadow: 0 0 0 3px rgba(63, 72, 204, 0.14);
 }
 
 textarea.form-control {

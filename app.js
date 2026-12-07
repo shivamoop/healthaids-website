@@ -17,15 +17,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Principals profile data
   const principals = {
-    immucor: {
-      name: 'Immucor',
-      subtitle: 'Transfusion & Transplantation Diagnostics (a Werfen company)',
-      logo: 'assets/principals/immucor.png',
+    baxter: {
+      name: 'Baxter',
+      subtitle: 'Baxter International Inc. — Hospital & Surgical Care',
+      logo: 'assets/principals/baxter.svg',
       about:
-        'Immucor is a global leader in transfusion and transplantation in vitro diagnostics, helping blood banks, donor centers, and clinical laboratories deliver safe, compatible blood and transplant testing worldwide.',
+        'Baxter is a global medtech leader delivering essential hospital, surgical, and critical care products across operating rooms, ICUs, and inpatient wards worldwide.',
       distributes:
-        'Automated immunohematology analyzers, blood typing and antibody screening reagents, solid-phase assays, and transfusion laboratory consumables across Indian hospital blood centers.',
-      url: 'https://transfusionandtransplant.werfen.com/'
+        'Intravenous therapies, infusion systems, parenteral nutrition, surgical hemostats, and hospital consumables across tertiary and multi-specialty hospitals in India.',
+      url: 'https://www.baxter.com/'
     },
     'fresenius-kabi': {
       name: 'Fresenius Kabi',
@@ -49,12 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     werfen: {
       name: 'Werfen',
-      subtitle: 'Specialized Clinical Diagnostics',
+      subtitle: 'Specialized Clinical & Transfusion Diagnostics',
       logo: 'assets/principals/werfen.png',
       about:
-        'Werfen is a worldwide leader in specialized diagnostics across Hemostasis, Acute Care Diagnostics, Autoimmunity, and Transfusion, serving hospitals and independent laboratories globally.',
+        'Werfen is a worldwide leader in specialized diagnostics across Hemostasis, Acute Care Diagnostics, Autoimmunity, and Transfusion & Transplant medicine, serving hospitals and clinical labs globally.',
       distributes:
-        'Coagulation and hemostasis analyzers, point-of-care blood gas and acute care systems, specialized assay reagents, and laboratory automation consumables.',
+        'Coagulation and hemostasis analyzers, point-of-care blood gas systems, transfusion & immunohematology diagnostics, and specialized assay reagents.',
       url: 'https://www.werfen.com/'
     },
     solventum: {
@@ -64,8 +64,58 @@ document.addEventListener('DOMContentLoaded', () => {
       about:
         'Solventum (formerly 3M Health Care) is a global healthcare company operating at the intersection of health science, material science, and clinical workflow safety.',
       distributes:
-        'Sterilization assurance products, surgical drapes and tapes, IV site management consumables, and hospital infection prevention supplies.',
+        'Sterilization assurance products, surgical drapes and tapes, IV site management consumables, wound care dressings, and hospital infection prevention supplies.',
       url: 'https://www.solventum.com/'
+    },
+    grifols: {
+      name: 'Grifols',
+      subtitle: 'Plasma-Derived Medicines & Diagnostic Solutions',
+      logo: 'assets/principals/grifols.png',
+      about:
+        'Grifols is a global healthcare company founded in Barcelona, Spain, pioneering plasma-derived medicines, transfusion safety diagnostics, and hospital pharmacy solutions.',
+      distributes:
+        'Transfusion medicine diagnostics, blood typing gel cards and instrumentation, hospital pharmacy compounding solutions, and specialized clinical care products.',
+      url: 'https://www.grifols.com/'
+    },
+    'organ-recovery-systems': {
+      name: 'Organ Recovery Systems',
+      subtitle: 'Organ Preservation Devices & Perfusion Solutions',
+      logo: 'assets/principals/organ-recovery-systems.png',
+      about:
+        'Organ Recovery Systems is a global leader in organ preservation technology, supporting transplant centers with hypothermic machine perfusion devices and preservation solutions.',
+      distributes:
+        'LifePort® organ transporter systems, sterile single-use perfusion circuits, cannulas, and organ preservation solutions (KPS-1® / SPS-1®) for transplant hospitals.',
+      url: 'https://www.organ-recovery.com/'
+    },
+    'abbott-diagnostics': {
+      name: 'Abbott Diagnostics',
+      subtitle: 'Abbott Core Laboratory & Point-of-Care Diagnostics',
+      logo: 'assets/principals/abbott-diagnostics.png',
+      about:
+        'Abbott Diagnostics is a global leader in in vitro diagnostics, providing automated laboratory instruments, assays, and point-of-care testing systems that inform clinical decisions worldwide.',
+      distributes:
+        'Automated immunoassay and clinical chemistry analyzers, hematology systems, diagnostic test kits, reagents, and laboratory consumables across hospital and reference labs.',
+      url: 'https://www.corelaboratory.abbott/'
+    },
+    natrox: {
+      name: 'NATROX® Wound Care',
+      subtitle: 'Continuous Topical Oxygen Therapy (Inotec AMD Ltd.)',
+      logo: 'assets/principals/natrox.png',
+      about:
+        'NATROX® Wound Care (developed by Inotec AMD Ltd., UK) pioneers portable Continuous Topical Oxygen Therapy (cTOT) technologies designed to promote healing in hard-to-heal and chronic wounds.',
+      distributes:
+        'NATROX® O₂ oxygen generators, sterile oxygen delivery systems, and advanced chronic wound therapy consumables for diabetic foot, venous, and surgical wound care.',
+      url: 'https://www.natroxwoundcare.com/'
+    },
+    'medskin-solutions': {
+      name: 'MedSkin Solutions',
+      subtitle: 'MedSkin Solutions Dr. Suwelack AG — Biomaterials & Regenerative Medicine',
+      logo: 'assets/principals/medskin-solutions.png',
+      about:
+        'MedSkin Solutions Dr. Suwelack AG is a German biotechnology and medical device manufacturer specializing in native collagen biomaterials and regenerative tissue scaffolds.',
+      distributes:
+        'Biological dermal reconstruction matrices, collagen-elastin tissue scaffolds, and regenerative biomaterials for reconstructive, burn, trauma, and surgical care.',
+      url: 'https://www.medskin-suwelack.com/'
     }
   };
 
