@@ -28,7 +28,7 @@
   ],
   "redirects": [
     {
-      "source": "/((?!assets/|styles\\.css|app\\.js|favicon\\.svg).+)",
+      "source": "/((?!assets/|styles\\.css|app\\.js).+)",
       "destination": "/",
       "permanent": true
     }
