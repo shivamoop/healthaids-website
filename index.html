@@ -578,6 +578,11 @@
               <textarea id="buyer-notes" name="Requirement" class="form-control" required placeholder="Share product name, department, or city"></textarea>
             </div>
 
+            <label class="form-consent-check">
+              <input type="checkbox" id="buyer-consent" required>
+              <span>I consent to Health Aids processing my enquiry details in accordance with the <button type="button" class="inline-legal-btn" data-open-legal="privacy">Privacy &amp; DPDP Notice</button>. *</span>
+            </label>
+
             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Buyer Enquiry</button>
             <div class="form-status" id="buyer-status" role="status"></div>
           </form>
@@ -631,6 +636,11 @@
               <textarea id="mfg-notes" name="Details" class="form-control" required placeholder="Brief summary of products and CE / FDA / CDSCO status"></textarea>
             </div>
 
+            <label class="form-consent-check">
+              <input type="checkbox" id="mfg-consent" required>
+              <span>I consent to Health Aids processing my partnership enquiry details in accordance with the <button type="button" class="inline-legal-btn" data-open-legal="privacy">Privacy &amp; DPDP Notice</button>. *</span>
+            </label>
+
             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Partnership Enquiry</button>
             <div class="form-status" id="manufacturer-status" role="status"></div>
           </form>
@@ -650,6 +660,10 @@
         <a href="#services">Services</a>
         <a href="#customers">Customers</a>
         <a href="#contact">Contact</a>
+        <button type="button" class="footer-legal-btn" data-open-legal="privacy">Privacy Policy</button>
+        <button type="button" class="footer-legal-btn" data-open-legal="cookies">Cookie Policy</button>
+        <button type="button" class="footer-legal-btn" id="open-cookie-prefs-footer">Cookie Settings</button>
+        <button type="button" class="footer-legal-btn" data-open-legal="terms">Terms &amp; Grievance</button>
       </div>
     </div>
   </footer>
@@ -679,6 +693,76 @@
       </a>
     </div>
   </div>
+
+  <!-- Cookie Preferences Modal -->
+  <div class="modal-overlay" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="cookie-modal-close" aria-label="Close cookie preferences">&times;</button>
+      <span class="section-eyebrow">Privacy Governance</span>
+      <h3 class="modal-title" id="cookie-modal-title">Cookie &amp; Consent Preferences</h3>
+      <p class="consent-desc">
+        Pursuant to the <strong>India DPDP Act 2023</strong>, <strong>EU/UK GDPR &amp; ePrivacy</strong>, and <strong>CCPA/CPRA</strong>, Health Aids sets non-essential browser storage only with your explicit opt-in consent.
+      </p>
+      <div id="gpc-status-note" class="gpc-notice" hidden>
+        Global Privacy Control (GPC) signal detected &mdash; optional categories are automatically disabled.
+      </div>
+      <div class="consent-cat-list">
+        <div class="consent-cat-item">
+          <div>
+            <strong>Strictly Necessary Storage</strong>
+            <p>Stores your privacy consent record and essential page security state.</p>
+          </div>
+          <span class="cat-badge">Always Active</span>
+        </div>
+        <label class="consent-cat-item">
+          <div>
+            <strong>Functional Preferences</strong>
+            <p>Remembers optional UI preferences across sessions.</p>
+          </div>
+          <input type="checkbox" id="toggle-functional" class="consent-toggle">
+        </label>
+        <label class="consent-cat-item">
+          <div>
+            <strong>Analytics &amp; Performance</strong>
+            <p>Helps measure aggregate distribution interest. Off by default.</p>
+          </div>
+          <input type="checkbox" id="toggle-analytics" class="consent-toggle">
+        </label>
+      </div>
+      <div class="consent-modal-actions">
+        <button type="button" class="btn btn-outline" id="cookie-modal-reject">Reject Non-Essential</button>
+        <button type="button" class="btn btn-outline" id="cookie-modal-save">Save Preferences</button>
+        <button type="button" class="btn btn-primary" id="cookie-modal-accept">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Legal / Privacy / DPDP Grievance Modal -->
+  <div class="modal-overlay" id="legal-modal" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="legal-modal-close" aria-label="Close legal notice">&times;</button>
+      <div id="legal-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <aside class="cookie-banner" id="cookie-banner" hidden role="dialog" aria-label="Cookie consent notice">
+    <div class="cookie-banner-inner">
+      <div class="cookie-banner-copy">
+        <strong>Your Privacy &amp; Cookie Choices</strong>
+        <p>
+          We use strictly necessary browser storage for core site security. Optional storage requires your consent under <strong>DPDP Act 2023</strong>, <strong>GDPR / ePrivacy</strong>, and <strong>CCPA/CPRA</strong>.
+          <button type="button" class="inline-legal-btn" data-open-legal="privacy">Privacy Policy</button> &bull;
+          <button type="button" class="inline-legal-btn" data-open-legal="cookies">Cookie Policy</button>
+        </p>
+      </div>
+      <div class="cookie-banner-actions">
+        <button type="button" class="btn btn-outline btn-compact" id="cookie-reject-btn">Reject All</button>
+        <button type="button" class="btn btn-outline btn-compact" id="cookie-customize-btn">Customize</button>
+        <button type="button" class="btn btn-primary btn-compact" id="cookie-accept-btn">Accept All</button>
+      </div>
+    </div>
+  </aside>
 
   <script src="app.js"></script>
 </body>

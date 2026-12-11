@@ -174,6 +174,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+      const consentCb = form.querySelector('input[type="checkbox"][required]');
+      if (consentCb && !consentCb.checked) {
+        status.textContent = 'Please confirm consent under our Privacy & DPDP Notice before submitting.';
+        status.classList.add('visible');
+        consentCb.focus();
+        return;
+      }
       const formData = new FormData(form);
       const lines = [];
       for (const [key, val] of formData.entries()) {
@@ -193,4 +200,134 @@ document.addEventListener('DOMContentLoaded', () => {
 
   bindEnquiryForm('buyer-form', 'buyer-status', 'Hospital / Buyer Enquiry');
   bindEnquiryForm('manufacturer-form', 'manufacturer-status', 'Manufacturer Distribution Partnership');
+
+  // DPDP Act 2023 / GDPR / ePrivacy / CCPA Cookie & Privacy Governance
+  const CONSENT_KEY = 'ha_consent_v1';
+  const gpcEnabled = Boolean(navigator.globalPrivacyControl);
+  const cookieBanner = document.getElementById('cookie-banner');
+  const cookieModal = document.getElementById('cookie-modal');
+  const legalModal = document.getElementById('legal-modal');
+  const legalModalBody = document.getElementById('legal-modal-body');
+  const toggleFunctional = document.getElementById('toggle-functional');
+  const toggleAnalytics = document.getElementById('toggle-analytics');
+  const gpcStatusNote = document.getElementById('gpc-status-note');
+
+  const readConsent = () => {
+    try {
+      const raw = localStorage.getItem(CONSENT_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch (_) {}
+    const match = document.cookie.match(new RegExp(`(?:^|; )${CONSENT_KEY}=([^;]*)`));
+    if (match) {
+      try { return JSON.parse(decodeURIComponent(match[1])); } catch (_) {}
+    }
+    return null;
+  };
+
+  const writeConsent = (prefs) => {
+    const payload = {
+      necessary: true,
+      functional: Boolean(prefs.functional),
+      analytics: Boolean(prefs.analytics),
+      gpcApplied: gpcEnabled,
+      updatedAt: new Date().toISOString()
+    };
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = `${CONSENT_KEY}=${encodeURIComponent(JSON.stringify(payload))}; Max-Age=15552000; Path=/; SameSite=Lax${secure}`;
+    try { localStorage.setItem(CONSENT_KEY, JSON.stringify(payload)); } catch (_) {}
+    if (cookieBanner) cookieBanner.setAttribute('hidden', '');
+    return payload;
+  };
+
+  const openModalEl = (el) => {
+    if (!el) return;
+    el.classList.add('open');
+    el.setAttribute('aria-hidden', 'false');
+  };
+
+  const closeModalEl = (el) => {
+    if (!el) return;
+    el.classList.remove('open');
+    el.setAttribute('aria-hidden', 'true');
+  };
+
+  const openCookiePrefs = () => {
+    const curr = readConsent() || { functional: false, analytics: false };
+    if (toggleFunctional) toggleFunctional.checked = gpcEnabled ? false : Boolean(curr.functional);
+    if (toggleAnalytics) toggleAnalytics.checked = gpcEnabled ? false : Boolean(curr.analytics);
+    if (gpcStatusNote) {
+      if (gpcEnabled) gpcStatusNote.removeAttribute('hidden');
+      else gpcStatusNote.setAttribute('hidden', '');
+    }
+    openModalEl(cookieModal);
+  };
+
+  const legalDocs = {
+    privacy: `
+      <div class="legal-doc">
+        <h3 id="legal-modal-title">Privacy &amp; Data Protection Notice</h3>
+        <p><strong>Data Fiduciary:</strong> Health Aids (406 Global Foyer, Golf Course Road, Sector 43, Gurugram 122002, India)</p>
+        <h4>1. Personal Data &amp; Purpose (DPDP Act 2023 / GDPR)</h4>
+        <p>Enquiry forms collect institutional/company name, contact name, email, phone number, and product details solely to respond to hospital procurement and manufacturer partnership enquiries via email (<code>info@healthaids.in</code>).</p>
+        <h4>2. Consent &amp; Withdrawal</h4>
+        <p>Processing relies on your explicit consent. You may withdraw or modify browser storage preferences anytime via <strong>Cookie Settings</strong> in the footer, or request data erasure via our Grievance Officer.</p>
+        <h4>3. Grievance Officer &amp; Data Rights</h4>
+        <p>Grievance Officer: <strong>info@healthaids.in</strong> &bull; Phone: <strong>+91-9615961587 / 0124-4258167</strong>. We honor <strong>Global Privacy Control (GPC)</strong> signals and do not sell personal data.</p>
+      </div>
+    `,
+    cookies: `
+      <div class="legal-doc">
+        <h3 id="legal-modal-title">Cookie &amp; Browser Storage Policy</h3>
+        <p>Health Aids uses no advertising trackers or unconsented third-party analytics.</p>
+        <ul>
+          <li><strong>Strictly Necessary:</strong> Stores your consent choice (<code>ha_consent_v1</code>, 180 days).</li>
+          <li><strong>Functional &amp; Analytics (Opt-In Only):</strong> Off by default until explicitly enabled.</li>
+        </ul>
+      </div>
+    `,
+    terms: `
+      <div class="legal-doc">
+        <h3 id="legal-modal-title">Terms of Use &amp; Regulatory Notice</h3>
+        <p>Health Aids distributes medical devices, pharmaceuticals, and clinical equipment to authorized hospitals, healthcare professionals, and institutional buyers across India subject to applicable CDSCO and manufacturer clearances.</p>
+        <h4>Grievance Redressal (India DPDP Act 2023 &amp; IT Rules)</h4>
+        <p>Email: <strong>info@healthaids.in</strong> &bull; Address: 406 Global Foyer, Sector 43, Gurugram 122002, India.</p>
+      </div>
+    `
+  };
+
+  if (!readConsent()) {
+    if (gpcEnabled) writeConsent({ functional: false, analytics: false });
+    else if (cookieBanner) cookieBanner.removeAttribute('hidden');
+  }
+
+  document.getElementById('cookie-accept-btn')?.addEventListener('click', () => writeConsent({ functional: true, analytics: true }));
+  document.getElementById('cookie-reject-btn')?.addEventListener('click', () => writeConsent({ functional: false, analytics: false }));
+  document.getElementById('cookie-customize-btn')?.addEventListener('click', openCookiePrefs);
+  document.getElementById('open-cookie-prefs-footer')?.addEventListener('click', openCookiePrefs);
+
+  document.getElementById('cookie-modal-accept')?.addEventListener('click', () => { writeConsent({ functional: true, analytics: true }); closeModalEl(cookieModal); });
+  document.getElementById('cookie-modal-reject')?.addEventListener('click', () => { writeConsent({ functional: false, analytics: false }); closeModalEl(cookieModal); });
+  document.getElementById('cookie-modal-save')?.addEventListener('click', () => {
+    writeConsent({ functional: toggleFunctional?.checked, analytics: toggleAnalytics?.checked });
+    closeModalEl(cookieModal);
+  });
+  document.getElementById('cookie-modal-close')?.addEventListener('click', () => closeModalEl(cookieModal));
+  document.getElementById('legal-modal-close')?.addEventListener('click', () => closeModalEl(legalModal));
+  cookieModal?.addEventListener('click', (e) => { if (e.target === cookieModal) closeModalEl(cookieModal); });
+  legalModal?.addEventListener('click', (e) => { if (e.target === legalModal) closeModalEl(legalModal); });
+
+  document.querySelectorAll('[data-open-legal]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!legalModalBody) return;
+      legalModalBody.innerHTML = legalDocs[btn.dataset.openLegal] || legalDocs.privacy;
+      openModalEl(legalModal);
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (cookieModal?.classList.contains('open')) closeModalEl(cookieModal);
+      if (legalModal?.classList.contains('open')) closeModalEl(legalModal);
+    }
+  });
 });
